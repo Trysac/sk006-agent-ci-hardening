@@ -1,0 +1,5 @@
+build:
+  tags:
+    - dedicated
+  script:
+    - echo "$CI_MERGE_REQUEST_TITLE"

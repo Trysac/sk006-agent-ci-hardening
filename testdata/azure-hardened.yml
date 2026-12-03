@@ -1,0 +1,7 @@
+trigger:
+  - main
+steps:
+  - script: echo "$BRANCH"
+    displayName: Show branch
+    env:
+      BRANCH: $(System.PullRequest.SourceBranch)

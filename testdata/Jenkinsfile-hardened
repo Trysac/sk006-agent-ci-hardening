@@ -1,0 +1,11 @@
+@Library('shared@11bd71901bbe5b1630ceea73d27597364c9af683') _
+pipeline {
+  agent any
+  stages {
+    stage('Build') {
+      steps {
+        sh 'echo "$CHANGE_TITLE"'
+      }
+    }
+  }
+}

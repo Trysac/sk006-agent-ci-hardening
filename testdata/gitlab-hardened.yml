@@ -1,0 +1,10 @@
+stages:
+  - deploy
+deploy:
+  stage: deploy
+  tags:
+    - dedicated
+  rules:
+    - if: $CI_COMMIT_REF_PROTECTED == "true"
+  script:
+    - ./deploy.sh --token $DEPLOY_TOKEN

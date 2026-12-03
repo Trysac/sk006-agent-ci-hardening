@@ -1,0 +1,6 @@
+stages:
+  - deploy
+deploy:
+  stage: deploy
+  script:
+    - ./deploy.sh --token $DEPLOY_TOKEN
