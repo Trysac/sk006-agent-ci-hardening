@@ -8,7 +8,7 @@
 
 ## Tokens
 
-<!-- tokens: filled by orchestrator -->
+Builder agent (Sonnet) total for its first assignment: 78,258 tokens and 166 tool calls across 4 repos (sk001, sk003, sk004, sk006), about 19,600 tokens per repo. The orchestrator measured this from the agent usage report; per-repo values are an even split, not separate measurements.
 
 ## Errors, causes and fixes
 
