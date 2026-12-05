@@ -1,0 +1,17 @@
+# agent-ci-hardening
+
+> Scan CI configuration for the risks that appear when coding agents read, edit or run inside pipelines: token permissions, unpinned actions, `pull_request_target` checkouts, untrusted expressions in scripts, secrets and disabled approvals. It reads files only. Deterministic, offline, stdlib-only Go. It never resolves action references against a remote. Go module `github.com/Trysac/sk006-agent-ci-hardening`, MIT licensed, Go >= 1.22, standard library only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): packages and their roles
+- [Usage](docs/usage.md): commands, flags and exit codes
+- [Rules](docs/rules.md): rule catalogue
+
+## Optional
+
+- [Testing](docs/TESTING.md): how the tests are organised
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history

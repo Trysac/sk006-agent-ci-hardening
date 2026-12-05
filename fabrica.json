@@ -1,0 +1,1 @@
+{"lang": "go", "package": "github.com/Trysac/sk006-agent-ci-hardening", "commands": {"install": [["go", "mod", "download"]], "check": [["go", "run", "./scripts/check"]]}}
