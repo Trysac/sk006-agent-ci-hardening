@@ -1,6 +1,8 @@
 ---
 name: agent-ci-hardening
 description: "Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines. Use when an agent edits or runs CI workflows, or before enabling agent-driven pull requests."
+metadata:
+  version: "1.0.0"
 ---
 
 # Agent CI hardening (lite)
@@ -15,6 +17,14 @@ Review and harden CI workflows that coding agents read, write or run inside. The
 - "Can an issue title run code in this job?"
 
 It reads files only. It never runs a pipeline, never calls the network and never looks up what a tag points to.
+
+## When NOT to use
+
+- GitLab CI, Azure Pipelines or Jenkins files with the lite edition: the script reads GitHub Actions workflows only, so a clean run on other formats proves nothing.
+- Checking whether a pinned SHA or tag is itself compromised: the scan never calls the network; verify the action upstream or with a supply chain tool such as OpenSSF Scorecard.
+- Permission rules of the coding agent itself (`.claude/settings.json`): use agent-config-audit.
+- Secrets already committed to the repo or stored in CI variables: use a secret scanner such as gitleaks and rotate the values.
+- Debugging a failing or slow pipeline: this is a security review, not a CI optimizer; for speed and cost use gitlab-azure-pipelines-optimizer.
 
 ## Flow
 
