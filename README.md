@@ -13,6 +13,18 @@ go install github.com/Trysac/sk006-agent-ci-hardening/cmd/agent-ci-hardening@lat
 go build -o agent-ci-hardening ./cmd/agent-ci-hardening
 ```
 
+## Use it in an agent
+
+The skill is the folder `skill/agent-ci-hardening/`. Copy it to where your agent looks for skills; for Claude Code:
+
+```sh
+git clone --depth 1 https://github.com/Trysac/sk006-agent-ci-hardening.git
+mkdir -p ~/.claude/skills
+cp -r sk006-agent-ci-hardening/skill/agent-ci-hardening ~/.claude/skills/
+```
+
+Start a new session and ask for the task ("Review this workflow before the agent edits it.") or call it by name: `/agent-ci-hardening`.
+
 ## Usage
 
 ```
